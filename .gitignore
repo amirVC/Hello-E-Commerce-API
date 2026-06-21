@@ -1,0 +1,112 @@
+# Build
+
+bin/
+obj/
+out/
+
+# Visual Studio
+
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+
+.idea/
+.vscode/
+
+# Logs
+
+logs/
+*.log
+
+# Test Results
+
+TestResults/
+coverage/
+coverage*.json
+coverage*.xml
+
+# NuGet
+
+*.nupkg
+*.snupkg
+
+# Node
+
+node_modules/
+
+# Publish
+
+publish/
+Publish/
+
+# Database Files
+
+*.mdf
+*.ldf
+*.ndf
+
+# Environment / Secrets
+
+.env
+.env.*
+secrets.json
+
+# Local App Settings
+
+appsettings.Development.json
+
+# Azure Publish Profiles
+
+*.pubxml
+*.publishsettings
+
+# OS Files
+
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# BenchmarkDotNet
+
+BenchmarkDotNet.Artifacts/
+
+# Local History
+
+.localhistory/
+
+# Generated Files
+
+Generated Files/
+
+# ReSharper
+
+_ReSharper*/
+*.DotSettings.user
+
+# NCrunch
+
+*NCrunch**
+nCrunchTemp_*
+
+# Temporary Files
+
+*.tmp
+*.temp
+*.cache
+
+# Package Folders
+
+packages/
+
+# SQL LocalDB
+
+*.db
+
+# Docker
+
+docker-compose.override.yml
